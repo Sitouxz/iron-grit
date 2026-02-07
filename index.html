@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Iron Grit - Home</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d70427",
+                        "background-light": "#e5e5e5",
+                        "background-dark": "#0a0a0a",
+                        "surface-dark": "#121212",
+                        "grit-border": "#333333"
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "condensed": ["Teko", "sans-serif"],
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-black dark:text-white font-display overflow-x-hidden transition-colors duration-200">
+    <header-component></header-component>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden grit-bg">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-black/60 z-10"></div>
+            <div class="w-full h-full bg-cover bg-center opacity-60 mix-blend-overlay grayscale"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCJ5XZZiLq5IjvmuRfA322LnfaxOJy0vBOJwCHZGT2_eFEzBRiEbBP1PKt0gbW2UqOK2C7kKpPhERT2NT6EUquUA-CMSQLh2x8OQeBaapsv0WvwML3M1Uqy4Mp8NRSXfi3CUPo-HktcixxT-7nms0sX2uV75llCjzu_cTJcc4LrOLjcaNWQmVXXpUec1YWvs6N8vSPW0Ut-SH0Pinba25hhQMXFNJ-3IlpzHHOtCU8p3iQ_MXqKuvieHD7kTnEULrklJwuUiS7e6i7t');">
+            </div>
+        </div>
+        <div
+            class="absolute inset-0 z-0 pointer-events-none opacity-40 mix-blend-screen bg-[url('https://images.unsplash.com/photo-1517963879466-e1b54ebd512d?q=80&amp;w=2670&amp;auto=format&amp;fit=crop')] bg-cover bg-center">
+        </div>
+        <div class="relative z-20 container mx-auto px-4 flex flex-col items-center justify-center text-center mt-20">
+            <h2 class="text-primary font-bold tracking-[0.2em] uppercase mb-4 animate-pulse">Est. 2023 // Athletic Club
+            </h2>
+            <h1
+                class="text-7xl md:text-9xl lg:text-[12rem] font-condensed font-bold leading-[0.85] text-white tracking-tighter uppercase mb-6 animate-heartbeat select-none drop-shadow-2xl mix-blend-lighten">
+                Break <br /> <span class="text-outline">The Bone</span>
+            </h1>
+            <p class="max-w-xl text-lg md:text-xl text-gray-300 mb-10 font-light tracking-wide">
+                Forge Your Legacy at Iron Grit. Pain is temporary. Iron is forever. The only way out is through the
+                suffering.
+            </p>
+            <a href="memberships.html"
+                class="group relative inline-flex items-center justify-center px-10 py-5 bg-transparent border-2 border-primary overflow-hidden font-bold text-white uppercase tracking-widest transition-all hover:bg-primary rounded-sm">
+                <span
+                    class="absolute w-0 h-0 transition-all duration-500 ease-out bg-white rounded-full group-hover:w-56 group-hover:h-56 opacity-10"></span>
+                <span class="relative flex items-center gap-2">
+                    Start The Suffering
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </span>
+            </a>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-20 animate-bounce">
+            <span class="text-[10px] text-gray-500 uppercase tracking-[0.2em]">Scroll</span>
+            <span class="material-symbols-outlined text-primary">keyboard_double_arrow_down</span>
+        </div>
+    </section>
+
+    <!-- The Creed Section -->
+    <section class="relative py-24 bg-background-dark overflow-hidden border-t border-white/5">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col gap-12">
+                <div
+                    class="flex flex-col md:flex-row items-baseline justify-between border-b border-primary/30 pb-6 mb-10">
+                    <h2 class="text-4xl md:text-6xl font-condensed font-bold text-white uppercase tracking-tight">The
+                        Creed</h2>
+                    <span class="text-primary font-mono text-sm tracking-widest">// MANIFESTO 001</span>
+                </div>
+                <div class="relative group cursor-default">
+                    <h3
+                        class="text-5xl md:text-8xl font-black uppercase text-justify leading-[0.9] tracking-tighter text-white/90 transition-all duration-500 hover:text-primary">
+                        We do not <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-gray-500 to-white">compromise.</span>
+                        <br />
+                        We do not <span class="italic font-light text-primary">quit.</span> <br />
+                        We are the <span
+                            class="text-outline hover:text-white transition-colors duration-300">Iron.</span>
+                    </h3>
+                    <div class="absolute -top-10 -right-10 opacity-10 rotate-12 pointer-events-none">
+                        <span class="material-symbols-outlined text-9xl text-white">sports_martial_arts</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+                    <div
+                        class="bg-surface-dark border border-white/10 p-8 hover:border-primary/50 transition-colors duration-300 group rounded-sm">
+                        <div
+                            class="mb-6 bg-background-dark p-3 w-fit rounded border border-white/5 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-3xl">fitness_center</span>
+                        </div>
+                        <h4 class="text-xl font-bold uppercase mb-2 text-white">Pain is Temporary</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">Embrace the grind. Every rep, every drop of
+                            sweat is a deposit into your future self. Do not negotiate with weakness.</p>
+                    </div>
+                    <div
+                        class="bg-surface-dark border border-white/10 p-8 hover:border-primary/50 transition-colors duration-300 group rounded-sm">
+                        <div
+                            class="mb-6 bg-background-dark p-3 w-fit rounded border border-white/5 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-3xl">local_fire_department</span>
+                        </div>
+                        <h4 class="text-xl font-bold uppercase mb-2 text-white">Iron is Forever</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">Built to last. We construct bodies and minds
+                            that can withstand the storm. Durability is our currency.</p>
+                    </div>
+                    <div
+                        class="bg-surface-dark border border-white/10 p-8 hover:border-primary/50 transition-colors duration-300 group rounded-sm">
+                        <div
+                            class="mb-6 bg-background-dark p-3 w-fit rounded border border-white/5 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-3xl">emoji_events</span>
+                        </div>
+                        <h4 class="text-xl font-bold uppercase mb-2 text-white">Forge Legacy</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">Leave your mark. When the clock stops, what
+                            remains is the character you forged in the fire of effort.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live WOD Section -->
+    <section class="relative py-20 bg-black">
+        <div
+            class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?q=80&amp;w=2669&amp;auto=format&amp;fit=crop')] bg-cover bg-fixed opacity-20 mix-blend-overlay">
+        </div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="flex flex-col lg:flex-row gap-12 items-center">
+                <div class="w-full lg:w-1/2">
+                    <div
+                        class="border-4 border-primary bg-background-dark p-1 relative shadow-[10px_10px_0px_0px_rgba(50,50,50,0.5)]">
+                        <div class="bg-white/5 p-4 flex justify-between items-center border-b border-white/10">
+                            <div class="flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+                                <span class="text-primary font-mono font-bold tracking-widest uppercase">Live WOD</span>
+                            </div>
+                            <span class="text-gray-500 font-mono text-sm">24 OCT 2023</span>
+                        </div>
+                        <div class="p-8 flex flex-col gap-6">
+                            <div>
+                                <h3 class="text-4xl font-condensed font-bold text-white uppercase mb-1">The Grinder</h3>
+                                <p class="text-primary text-sm font-mono tracking-widest">// TIME CAP: 20 MIN</p>
+                            </div>
+                            <div
+                                class="space-y-4 font-mono text-sm md:text-base text-gray-300 border-l-2 border-primary/30 pl-4">
+                                <div class="flex justify-between border-b border-white/5 pb-2">
+                                    <span>100 Wall Balls</span>
+                                    <span class="text-gray-500">20/14 lbs</span>
+                                </div>
+                                <div class="flex justify-between border-b border-white/5 pb-2">
+                                    <span>75 Power Snatches</span>
+                                    <span class="text-gray-500">75/55 lbs</span>
+                                </div>
+                                <div class="flex justify-between border-b border-white/5 pb-2">
+                                    <span>50 Box Jumps</span>
+                                    <span class="text-gray-500">24/20 in</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>25 Muscle Ups</span>
+                                    <span class="text-gray-500">Bar/Ring</span>
+                                </div>
+                            </div>
+                            <a href="tracker.html"
+                                class="mt-4 text-center bg-white text-black font-bold uppercase py-3 hover:bg-primary hover:text-white transition-colors rounded-sm">
+                                View Full Workout Details
+                            </a>
+                        </div>
+                        <div
+                            class="absolute top-0 left-0 w-4 h-4 border-t-4 border-l-4 border-white -translate-x-1 -translate-y-1">
+                        </div>
+                        <div
+                            class="absolute bottom-0 right-0 w-4 h-4 border-b-4 border-r-4 border-white translate-x-1 translate-y-1">
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2 flex flex-col gap-6 text-right items-end">
+                    <h2 class="text-5xl md:text-7xl font-condensed font-bold text-white uppercase leading-none">
+                        Compete <br /> With <br /> <span class="text-primary">Yourself</span>
+                    </h2>
+                    <p class="text-gray-400 max-w-md">Our programming is designed to test your limits. Scale as needed,
+                        but never lower the intensity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule CTA Strip -->
+    <section class="bg-primary py-12 border-y border-black">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-6">
+            <h2 class="text-3xl md:text-5xl font-condensed font-bold text-black uppercase">Ready to enter the arena?
+            </h2>
+            <a href="memberships.html"
+                class="bg-black text-white px-8 py-4 font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-colors rounded-sm shadow-xl whitespace-nowrap">
+                Book First Class Free
+            </a>
+        </div>
+    </section>
+
+    <footer-component></footer-component>
+
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+
+</html>

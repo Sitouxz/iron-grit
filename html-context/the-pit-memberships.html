@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Pit - Memberships | Iron Grit</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Theme Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d70427",
+                        "background-light": "#f8f5f6",
+                        "background-dark": "#181112",
+                        "surface-dark": "#231516",
+                        "border-dark": "#3a272a",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "sans": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    boxShadow: {
+                        'brutal': '8px 8px 0px 0px #000000',
+                        'brutal-hover': '4px 4px 0px 0px #000000',
+                        'brutal-sm': '4px 4px 0px 0px #000000',
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for raw feel */
+        ::-webkit-scrollbar {
+            width: 12px
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #181112
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #3a272a;
+            border: 2px solid #181112
+        }
+
+        /* Brutalist utility classes */
+        .brutal-border {
+            border: 4px solid #000
+        }
+
+        .brutal-card {
+            background-color: #231516;
+            border: 4px solid #000;
+            box-shadow: 8px 8px 0 0 #000;
+            transition: all 0.1s ease-in-out
+        }
+
+        .brutal-card:hover {
+            transform: translate(2px, 2px);
+            box-shadow: 6px 6px 0 0 #000
+        }
+
+        .brutal-btn {
+            background-color: #d70427;
+            color: white;
+            border: 4px solid #000;
+            box-shadow: 6px 6px 0 0 #000;
+            text-transform: uppercase;
+            font-weight: 800;
+            transition: all 0.1s
+        }
+
+        .brutal-btn:active {
+            transform: translate(4px, 4px);
+            box-shadow: 2px 2px 0 0 #000
+        }
+
+        .texture-overlay {
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCZXVeUP5NcKJQD68fWH6Sv0dAuQIoYUGAHLpgTguOnjQf-dnyTDzUkJeIQrhCYlWmWLYqDvBTtOgeo5k1g4AumKYfsKWV1sqA5Hih_xLbeTM_6f5trGa4105Hto_82kh915sBT6w4HUBDXtuKG-DaAdPjUBtKcwPf6f8z2q_znIHD7ss1ocD3JUdh2seOPr-fSqTHvx-V9o0i5_4w2EwnHz1AsR40AQcyDPQ7HiMQzxNrJNMYNsaE14qSBhdmK3TN5G6tctjjM5L4V);
+            pointer-events: none
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-black dark:text-white font-display overflow-x-hidden min-h-screen flex flex-col relative">
+    <!-- Texture Overlay -->
+    <div class="fixed inset-0 w-full h-full texture-overlay z-50 mix-blend-overlay"></div>
+    <!-- Navigation -->
+    <header class="sticky top-0 z-40 w-full brutal-border border-l-0 border-r-0 border-t-0 bg-[#181112] px-6 py-4">
+        <div class="mx-auto flex max-w-7xl items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div
+                    class="flex h-10 w-10 items-center justify-center bg-primary brutal-border border-[3px] shadow-[3px_3px_0px_#000]">
+                    <span class="material-symbols-outlined text-white text-2xl">fitness_center</span>
+                </div>
+                <h2 class="text-2xl font-black uppercase tracking-tighter text-white">IRON GRIT</h2>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-sm font-bold uppercase tracking-widest text-white hover:text-primary transition-colors"
+                    href="#">Programs</a>
+                <a class="text-sm font-bold uppercase tracking-widest text-white hover:text-primary transition-colors"
+                    href="#">Coaches</a>
+                <a class="text-sm font-bold uppercase tracking-widest text-white hover:text-primary transition-colors"
+                    href="#">The Pit</a>
+                <a class="text-sm font-bold uppercase tracking-widest text-white hover:text-primary transition-colors"
+                    href="#">Store</a>
+            </nav>
+            <button
+                class="hidden md:flex bg-white text-black brutal-border border-[3px] px-6 py-2 text-sm font-black uppercase tracking-wider shadow-[4px_4px_0px_#d70427] hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-[2px_2px_0px_#d70427] active:translate-y-[4px] active:translate-x-[4px] active:shadow-none transition-all">
+                Member Login
+            </button>
+            <button class="md:hidden text-white">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <main class="flex-1 w-full">
+        <section
+            class="relative w-full overflow-hidden brutal-border border-x-0 border-t-0 bg-[#231516] py-20 lg:py-32">
+            <!-- Background Image -->
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-transparent z-10"></div>
+                <div class="h-full w-full bg-cover bg-center grayscale contrast-125"
+                    data-alt="Gritty warehouse gym with weights and chains"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDohfD-ZShpTB0eroCkcmpLQHKaXEnX7_oy1wzs5GnxAelbCQeJREXo2xaNgFivsarAeqexa44GUHSMM-82dHkSFUrql6hTbEDiK54t3OA6tMtXBa7P1DgQ78sAJUIhYCtqmzOzMZVl47yTKARvNltXprtUiJSZacM1kbB5djVD6cgwpzjhQs1U6ZC_7stn0KGtRa0Z1z6pe3jMxtyecgdxfM12c8OcLzbZ3iQwfbCPkqs9yTzC27FySCMXJB8FwRveblcVTbTQWK2K');">
+                </div>
+            </div>
+            <div class="relative z-20 mx-auto max-w-7xl px-6">
+                <div class="max-w-3xl">
+                    <div
+                        class="mb-4 inline-block bg-primary px-4 py-2 brutal-border border-[3px] shadow-[4px_4px_0px_white]">
+                        <span class="text-sm font-black uppercase tracking-widest text-white">EST. 2024 // NO
+                            SHORTCUTS</span>
+                    </div>
+                    <h1
+                        class="mb-6 font-display text-6xl font-black uppercase leading-[0.9] tracking-tighter text-white md:text-8xl">
+                        Enter <br /><span class="text-primary" style="-webkit-text-stroke: 2px white;">The Pit</span>
+                    </h1>
+                    <p class="mb-10 max-w-xl text-lg font-medium leading-relaxed text-gray-300 md:text-xl">
+                        Forging elite fitness at Iron Grit Athletic Club. This isn't a spa. It's a proving ground.
+                        Choose your level of commitment.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button class="brutal-btn px-8 py-4 text-base tracking-widest">
+                            Start Your Trial
+                        </button>
+                        <button
+                            class="bg-black text-white brutal-border border-white px-8 py-4 text-base font-bold uppercase tracking-widest shadow-[6px_6px_0px_white] hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-[4px_4px_0px_white] transition-all">
+                            Take A Tour
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Decorative diagonal stripes -->
+            <div
+                class="absolute bottom-0 right-0 h-32 w-64 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiPgo8cmVjdCB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjMjMxNTE2Ii8+CjxwYXRoIGQ9Ik0wIDBMOCA4Wk04IDBMMCA4WiIgc3Ryb2tlPSIjZDcwNDI3IiBzdHJva2Utd2lkdGg9IjEiLz4KPC9zdmc+')] opacity-50">
+            </div>
+        </section>
+        <!-- Pricing Section -->
+        <section class="bg-[#181112] py-20 relative">
+            <!-- Industrial decorative elements -->
+            <div class="absolute top-0 left-10 w-4 h-full bg-[#231516] border-x border-[#3a272a] hidden xl:block"></div>
+            <div class="absolute top-0 right-10 w-4 h-full bg-[#231516] border-x border-[#3a272a] hidden xl:block">
+            </div>
+            <div class="mx-auto max-w-7xl px-6 relative z-10">
+                <div class="mb-16 text-center">
+                    <h2 class="text-4xl font-black uppercase tracking-tighter text-white md:text-6xl">Levels of <span
+                            class="text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-500">Commitment</span>
+                    </h2>
+                    <div class="mx-auto mt-4 h-2 w-24 bg-primary"></div>
+                </div>
+                <div class="grid gap-8 md:grid-cols-3 md:gap-6 lg:gap-10">
+                    <!-- Level 1 -->
+                    <div class="brutal-card flex flex-col p-0">
+                        <div class="bg-white p-6 brutal-border border-x-0 border-t-0 border-b-[4px]">
+                            <h3 class="text-xl font-black uppercase tracking-tight text-black">The Foundation</h3>
+                            <p class="text-xs font-bold uppercase tracking-widest text-gray-500">Basic Access</p>
+                        </div>
+                        <div class="flex-1 p-8 bg-[#231516]">
+                            <div class="mb-8 flex items-baseline">
+                                <span class="text-5xl font-black text-white">$99</span>
+                                <span class="ml-2 font-mono text-sm text-gray-400">/MO</span>
+                            </div>
+                            <ul class="mb-8 space-y-4">
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">Open Gym Access</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">Locker Room Access</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">Free WiFi</span>
+                                </li>
+                                <li class="flex items-start gap-3 opacity-50">
+                                    <span
+                                        class="material-symbols-outlined text-gray-600 font-bold">check_box_outline_blank</span>
+                                    <span
+                                        class="text-sm font-medium uppercase text-gray-600 line-through">Classes</span>
+                                </li>
+                            </ul>
+                            <button
+                                class="w-full bg-[#3a272a] hover:bg-white hover:text-black text-white brutal-border border-[3px] py-3 text-sm font-black uppercase tracking-widest shadow-[4px_4px_0px_black] transition-all hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-[2px_2px_0px_black]">
+                                Start Level 1
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Level 2 (Most Popular) -->
+                    <div class="brutal-card flex flex-col p-0 relative transform md:-translate-y-4 z-10">
+                        <div
+                            class="absolute -top-5 left-1/2 -translate-x-1/2 bg-primary px-4 py-1 brutal-border border-[3px] shadow-[4px_4px_0px_black]">
+                            <span class="text-xs font-black uppercase tracking-widest text-white">Most Popular</span>
+                        </div>
+                        <div class="bg-primary p-6 brutal-border border-x-0 border-t-0 border-b-[4px]">
+                            <h3 class="text-xl font-black uppercase tracking-tight text-white">The Grind</h3>
+                            <p class="text-xs font-bold uppercase tracking-widest text-black">Full Access</p>
+                        </div>
+                        <div class="flex-1 p-8 bg-[#231516]">
+                            <div class="mb-8 flex items-baseline">
+                                <span class="text-5xl font-black text-white">$159</span>
+                                <span class="ml-2 font-mono text-sm text-gray-400">/MO</span>
+                            </div>
+                            <ul class="mb-8 space-y-4">
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-bold uppercase text-white">Unlimited Classes</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-bold uppercase text-white">Open Gym Access</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-bold uppercase text-white">Performance Tracking</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-bold uppercase text-white">Community Events</span>
+                                </li>
+                            </ul>
+                            <button class="brutal-btn w-full py-4 text-sm tracking-widest">
+                                Start Level 2
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Level 3 -->
+                    <div class="brutal-card flex flex-col p-0">
+                        <div class="bg-black p-6 brutal-border border-x-0 border-t-0 border-b-[4px] border-gray-700">
+                            <h3 class="text-xl font-black uppercase tracking-tight text-white">The Obsession</h3>
+                            <p class="text-xs font-bold uppercase tracking-widest text-primary">Elite Access</p>
+                        </div>
+                        <div class="flex-1 p-8 bg-[#231516]">
+                            <div class="mb-8 flex items-baseline">
+                                <span class="text-5xl font-black text-white">$249</span>
+                                <span class="ml-2 font-mono text-sm text-gray-400">/MO</span>
+                            </div>
+                            <ul class="mb-8 space-y-4">
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">1-on-1 Coaching</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">Nutrition Plan</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">24/7 Access</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">Private Gear Locker</span>
+                                </li>
+                            </ul>
+                            <button
+                                class="w-full bg-[#3a272a] hover:bg-white hover:text-black text-white brutal-border border-[3px] py-3 text-sm font-black uppercase tracking-widest shadow-[4px_4px_0px_black] transition-all hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-[2px_2px_0px_black]">
+                                Start Level 3
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- FAQ Section -->
+        <section class="border-t-4 border-black bg-white dark:bg-[#181112] py-20">
+            <div class="mx-auto max-w-4xl px-6">
+                <div class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                    <div>
+                        <h2
+                            class="text-4xl font-black uppercase tracking-tighter text-black dark:text-white md:text-5xl">
+                            Iron <span class="text-primary">FAQ</span></h2>
+                        <p class="mt-2 text-lg font-bold uppercase text-gray-500">Answers without the fluff</p>
+                    </div>
+                    <div
+                        class="h-4 w-full md:w-32 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiPgo8cmVjdCB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjZmZmZmZmIi8+CjxwYXRoIGQ9Ik0wIDBMOCA4Wk04IDBMMCA4WiIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+')]">
+                    </div>
+                </div>
+                <div class="flex flex-col gap-6">
+                    <!-- FAQ Item 1 -->
+                    <details class="group brutal-card bg-[#231516] shadow-[6px_6px_0px_#d70427]">
+                        <summary
+                            class="flex cursor-pointer items-center justify-between p-6 list-none [&amp;::-webkit-details-marker]:hidden">
+                            <h3
+                                class="text-lg font-black uppercase tracking-wide text-white group-hover:text-primary transition-colors">
+                                Can I freeze my membership?</h3>
+                            <span
+                                class="material-symbols-outlined text-3xl text-white transition-transform duration-300 group-open:rotate-180 group-open:text-primary">expand_more</span>
+                        </summary>
+                        <div class="border-t-4 border-black p-6 pt-4">
+                            <p class="font-medium leading-relaxed text-gray-300">Yes. We understand life happens or
+                                injuries occur. You can freeze your membership for up to 3 months per calendar year with
+                                a 7-day notice. No questions asked.</p>
+                        </div>
+                    </details>
+                    <!-- FAQ Item 2 -->
+                    <details class="group brutal-card bg-[#231516] shadow-[6px_6px_0px_#d70427]">
+                        <summary
+                            class="flex cursor-pointer items-center justify-between p-6 list-none [&amp;::-webkit-details-marker]:hidden">
+                            <h3
+                                class="text-lg font-black uppercase tracking-wide text-white group-hover:text-primary transition-colors">
+                                What equipment is in The Pit?</h3>
+                            <span
+                                class="material-symbols-outlined text-3xl text-white transition-transform duration-300 group-open:rotate-180 group-open:text-primary">expand_more</span>
+                        </summary>
+                        <div class="border-t-4 border-black p-6 pt-4">
+                            <p class="font-medium leading-relaxed text-gray-300">We stock Rouge rig systems, Eleiko
+                                barbells, concept2 rowers, ski ergs, assault bikes, and enough plates to sink a
+                                battleship. No machines, just free weights and functional gear.</p>
+                        </div>
+                    </details>
+                    <!-- FAQ Item 3 -->
+                    <details class="group brutal-card bg-[#231516] shadow-[6px_6px_0px_#d70427]">
+                        <summary
+                            class="flex cursor-pointer items-center justify-between p-6 list-none [&amp;::-webkit-details-marker]:hidden">
+                            <h3
+                                class="text-lg font-black uppercase tracking-wide text-white group-hover:text-primary transition-colors">
+                                Do you offer drop-in rates?</h3>
+                            <span
+                                class="material-symbols-outlined text-3xl text-white transition-transform duration-300 group-open:rotate-180 group-open:text-primary">expand_more</span>
+                        </summary>
+                        <div class="border-t-4 border-black p-6 pt-4">
+                            <p class="font-medium leading-relaxed text-gray-300">Absolutely. $25 for a single session,
+                                or buy a t-shirt and the session is on us. Experienced CrossFitters only for drop-ins
+                                during class times.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <!-- CTA / Footer Area -->
+        <footer class="border-t-4 border-black bg-[#d70427] text-white">
+            <div class="mx-auto flex max-w-7xl flex-col items-center gap-10 px-6 py-20 md:flex-row md:justify-between">
+                <div class="flex flex-col gap-4">
+                    <h2 class="text-5xl font-black uppercase leading-none tracking-tighter text-black md:text-7xl">
+                        Stop <br />Waiting
+                    </h2>
+                    <p class="text-lg font-bold uppercase tracking-widest text-black">The weights won't lift themselves.
+                    </p>
+                </div>
+                <div class="flex flex-col gap-6 md:items-end">
+                    <div class="brutal-card bg-black p-8 shadow-[8px_8px_0px_white]">
+                        <h4 class="mb-4 text-xl font-black uppercase text-white">Location</h4>
+                        <address class="not-italic text-gray-400">
+                            1094 Ironworks Ave<br />
+                            Sector 4, Industrial District<br />
+                            Metro City, ST 90210
+                        </address>
+                        <h4 class="mt-6 mb-4 text-xl font-black uppercase text-white">Hours</h4>
+                        <p class="text-gray-400">Mon-Fri: 05:00 - 22:00<br />Sat-Sun: 08:00 - 18:00</p>
+                    </div>
+                    <button
+                        class="bg-white text-black brutal-border border-[3px] px-10 py-4 text-xl font-black uppercase tracking-widest shadow-[6px_6px_0px_black] hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-[4px_4px_0px_black] active:translate-y-[6px] active:translate-x-[6px] active:shadow-none transition-all w-full md:w-auto">
+                        Join The Pit Now
+                    </button>
+                </div>
+            </div>
+            <div class="border-t-4 border-black bg-black py-4 text-center">
+                <p class="text-xs font-bold uppercase tracking-widest text-gray-600">© 2024 Iron Grit Athletic Club. All
+                    Rights Reserved.</p>
+            </div>
+        </footer>
+    </main>
+</body>
+
+</html>

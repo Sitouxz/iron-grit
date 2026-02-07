@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Pit - Memberships | Iron Grit</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d70427",
+                        "background-light": "#f8f5f6",
+                        "background-dark": "#181112",
+                        "surface-dark": "#231516",
+                        "border-dark": "#3a272a",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "sans": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "0px" },
+                    boxShadow: {
+                        'brutal': '8px 8px 0px 0px #000000',
+                        'brutal-hover': '4px 4px 0px 0px #000000',
+                        'brutal-sm': '4px 4px 0px 0px #000000',
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-black dark:text-white font-display overflow-x-hidden min-h-screen flex flex-col relative">
+    <div class="fixed inset-0 w-full h-full texture-overlay z-50 mix-blend-overlay"></div>
+    <header-component></header-component>
+
+    <main class="flex-1 w-full pt-20">
+        <section
+            class="relative w-full overflow-hidden brutal-border border-x-0 border-t-0 bg-[#231516] py-20 lg:py-32">
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-transparent z-10"></div>
+                <div class="h-full w-full bg-cover bg-center grayscale contrast-125"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDohfD-ZShpTB0eroCkcmpLQHKaXEnX7_oy1wzs5GnxAelbCQeJREXo2xaNgFivsarAeqexa44GUHSMM-82dHkSFUrql6hTbEDiK54t3OA6tMtXBa7P1DgQ78sAJUIhYCtqmzOzMZVl47yTKARvNltXprtUiJSZacM1kbB5djVD6cgwpzjhQs1U6ZC_7stn0KGtRa0Z1z6pe3jMxtyecgdxfM12c8OcLzbZ3iQwfbCPkqs9yTzC27FySCMXJB8FwRveblcVTbTQWK2K');">
+                </div>
+            </div>
+            <div class="relative z-20 mx-auto max-w-7xl px-6">
+                <div class="max-w-3xl">
+                    <div
+                        class="mb-4 inline-block bg-primary px-4 py-2 brutal-border border-[3px] shadow-[4px_4px_0px_white]">
+                        <span class="text-sm font-black uppercase tracking-widest text-white">EST. 2024 // NO
+                            SHORTCUTS</span>
+                    </div>
+                    <h1
+                        class="mb-6 font-display text-6xl font-black uppercase leading-[0.9] tracking-tighter text-white md:text-8xl">
+                        Enter <br /><span class="text-primary" style="-webkit-text-stroke: 2px white;">The Pit</span>
+                    </h1>
+                    <p class="mb-10 max-w-xl text-lg font-medium leading-relaxed text-gray-300 md:text-xl">
+                        Forging elite fitness at Iron Grit Athletic Club. This isn't a spa. It's a proving ground.
+                        Choose your level of commitment.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button class="brutal-btn px-8 py-4 text-base tracking-widest">Start Your Trial</button>
+                        <button
+                            class="bg-black text-white brutal-border border-white px-8 py-4 text-base font-bold uppercase tracking-widest shadow-[6px_6px_0px_white] hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-[4px_4px_0px_white] transition-all">Take
+                            A Tour</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-[#181112] py-20 relative">
+            <div class="mx-auto max-w-7xl px-6 relative z-10">
+                <div class="mb-16 text-center">
+                    <h2 class="text-4xl font-black uppercase tracking-tighter text-white md:text-6xl">Levels of <span
+                            class="text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-500">Commitment</span>
+                    </h2>
+                    <div class="mx-auto mt-4 h-2 w-24 bg-primary"></div>
+                </div>
+                <div class="grid gap-8 md:grid-cols-3 md:gap-6 lg:gap-10">
+                    <!-- Level 1 -->
+                    <div class="brutal-card flex flex-col p-0">
+                        <div class="bg-white p-6 brutal-border border-x-0 border-t-0 border-b-[4px]">
+                            <h3 class="text-xl font-black uppercase tracking-tight text-black">The Foundation</h3>
+                            <p class="text-xs font-bold uppercase tracking-widest text-gray-500">Basic Access</p>
+                        </div>
+                        <div class="flex-1 p-8 bg-[#231516]">
+                            <div class="mb-8 flex items-baseline">
+                                <span class="text-5xl font-black text-white">$99</span>
+                                <span class="ml-2 font-mono text-sm text-gray-400">/MO</span>
+                            </div>
+                            <ul class="mb-8 space-y-4">
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">Open Gym Access</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">Locker Room Access</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">Free WiFi</span>
+                                </li>
+                            </ul>
+                            <button
+                                class="w-full bg-[#3a272a] hover:bg-white hover:text-black text-white brutal-border border-[3px] py-3 text-sm font-black uppercase tracking-widest shadow-[4px_4px_0px_black] transition-all hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-[2px_2px_0px_black]">Start
+                                Level 1</button>
+                        </div>
+                    </div>
+                    <!-- Level 2 -->
+                    <div class="brutal-card flex flex-col p-0 relative transform md:-translate-y-4 z-10">
+                        <div
+                            class="absolute -top-5 left-1/2 -translate-x-1/2 bg-primary px-4 py-1 brutal-border border-[3px] shadow-[4px_4px_0px_black]">
+                            <span class="text-xs font-black uppercase tracking-widest text-white">Most Popular</span>
+                        </div>
+                        <div class="bg-primary p-6 brutal-border border-x-0 border-t-0 border-b-[4px]">
+                            <h3 class="text-xl font-black uppercase tracking-tight text-white">The Grind</h3>
+                            <p class="text-xs font-bold uppercase tracking-widest text-black">Full Access</p>
+                        </div>
+                        <div class="flex-1 p-8 bg-[#231516]">
+                            <div class="mb-8 flex items-baseline">
+                                <span class="text-5xl font-black text-white">$159</span>
+                                <span class="ml-2 font-mono text-sm text-gray-400">/MO</span>
+                            </div>
+                            <ul class="mb-8 space-y-4">
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-bold uppercase text-white">Unlimited Classes</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-bold uppercase text-white">Open Gym Access</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-bold uppercase text-white">Performance Tracking</span>
+                                </li>
+                            </ul>
+                            <button class="brutal-btn w-full py-4 text-sm tracking-widest">Start Level 2</button>
+                        </div>
+                    </div>
+                    <!-- Level 3 -->
+                    <div class="brutal-card flex flex-col p-0">
+                        <div class="bg-black p-6 brutal-border border-x-0 border-t-0 border-b-[4px] border-gray-700">
+                            <h3 class="text-xl font-black uppercase tracking-tight text-white">The Obsession</h3>
+                            <p class="text-xs font-bold uppercase tracking-widest text-primary">Elite Access</p>
+                        </div>
+                        <div class="flex-1 p-8 bg-[#231516]">
+                            <div class="mb-8 flex items-baseline">
+                                <span class="text-5xl font-black text-white">$249</span>
+                                <span class="ml-2 font-mono text-sm text-gray-400">/MO</span>
+                            </div>
+                            <ul class="mb-8 space-y-4">
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">1-on-1 Coaching</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">Nutrition Plan</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary font-bold">check_box</span>
+                                    <span class="text-sm font-medium uppercase text-gray-300">24/7 Access</span>
+                                </li>
+                            </ul>
+                            <button
+                                class="w-full bg-[#3a272a] hover:bg-white hover:text-black text-white brutal-border border-[3px] py-3 text-sm font-black uppercase tracking-widest shadow-[4px_4px_0px_black] transition-all hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-[2px_2px_0px_black]">Start
+                                Level 3</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer-component></footer-component>
+
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+
+</html>

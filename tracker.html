@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Iron Grit - Daily WOD</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d70427",
+                        "background-light": "#f8f5f6",
+                        "background-dark": "#230f12",
+                        "carbon": "#181112",
+                        "surface": "#2d1b1e",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white overflow-x-hidden min-h-screen flex flex-col font-display">
+    <header-component></header-component>
+
+    <main class="flex-grow flex flex-col lg:flex-row max-w-[1440px] mx-auto w-full pt-20">
+        <!-- WOD Section (Left) -->
+        <div class="flex-1 p-6 md:p-10 border-r-0 lg:border-r border-white/5 bg-background-dark/50">
+            <div
+                class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 border-b-4 border-white/10 pb-6">
+                <div>
+                    <h1 class="text-5xl md:text-7xl font-black tracking-tighter text-white mb-2 uppercase">
+                        24 OCT <span class="text-primary">2023</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl text-white/50 tracking-widest font-mono uppercase">/// Iron Grit Daily
+                        Programming</p>
+                </div>
+                <div class="mt-4 md:mt-0 px-4 py-1 bg-white/5 border border-white/10 rounded-full">
+                    <span class="text-xs font-bold tracking-[0.2em] text-primary uppercase">Active Cycle: Hyrox
+                        Prep</span>
+                </div>
+            </div>
+            <div class="space-y-12">
+                <section class="relative group">
+                    <div
+                        class="absolute -left-4 top-0 bottom-0 w-1 bg-primary/30 group-hover:bg-primary transition-colors">
+                    </div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="material-symbols-outlined text-3xl text-primary">fitness_center</span>
+                        <h2 class="text-3xl font-bold tracking-tight text-white uppercase">Strength: Back Squat</h2>
+                    </div>
+                    <div class="bg-surface/50 border border-white/5 p-6 md:p-8 rounded-sm backdrop-blur-sm">
+                        <div class="flex flex-col gap-4">
+                            <p class="text-xl md:text-2xl font-medium text-white leading-relaxed">5 sets of 3 reps @ 85%
+                                1RM</p>
+                            <div class="h-px w-full bg-gradient-to-r from-white/20 to-transparent my-2"></div>
+                            <p class="text-white/70 font-mono text-sm uppercase tracking-wide">
+                                <span class="text-primary font-bold mr-2">NOTES:</span>
+                                Rest 2:00 between sets. Focus on depth and explosive drive out of the hole.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+                <div class="h-4 border-b-4 border-dashed border-white/10 w-full opacity-50"></div>
+                <section class="relative group">
+                    <div
+                        class="absolute -left-4 top-0 bottom-0 w-1 bg-primary/30 group-hover:bg-primary transition-colors">
+                    </div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="material-symbols-outlined text-3xl text-primary">timer</span>
+                        <h2 class="text-3xl font-bold tracking-tight text-white uppercase">Metcon: 'The Grinder'</h2>
+                    </div>
+                    <div
+                        class="bg-surface/50 border border-white/5 p-6 md:p-8 rounded-sm backdrop-blur-sm relative overflow-hidden">
+                        <div class="relative z-10">
+                            <div
+                                class="inline-block bg-primary px-3 py-1 text-white text-sm font-bold uppercase mb-4 rounded-sm">
+                                AMRAP 15 MIN</div>
+                            <ul class="space-y-4 text-lg md:text-xl text-white font-medium">
+                                <li class="flex items-center gap-3"><span
+                                        class="h-2 w-2 bg-primary rounded-full"></span> 15 Wall Balls (20/14 lb)</li>
+                                <li class="flex items-center gap-3"><span
+                                        class="h-2 w-2 bg-primary rounded-full"></span> 10 Toes-to-Bar</li>
+                                <li class="flex items-center gap-3"><span
+                                        class="h-2 w-2 bg-primary rounded-full"></span> 5 Deadlifts (225/155 lb)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <!-- Leaderboard Section (Right) -->
+        <div class="w-full lg:w-[400px] bg-[#1a1112] border-l border-white/5 flex flex-col relative">
+            <div class="p-6 border-b border-white/10 bg-surface/30">
+                <h3 class="text-xl font-bold text-white uppercase tracking-wider flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary">trophy</span> Leaderboard
+                </h3>
+            </div>
+            <div class="flex-1 overflow-y-auto p-4 space-y-3">
+                <div
+                    class="group flex items-center gap-4 p-3 bg-white/5 border border-primary/30 rounded-sm hover:bg-white/10 transition-colors cursor-pointer">
+                    <div class="text-2xl font-black text-primary w-8 text-center">1</div>
+                    <div class="flex-1">
+                        <h4 class="text-white font-bold text-sm uppercase leading-none mb-1">Marcus F.</h4>
+                        <p class="text-xs text-white/50 uppercase">7R + 5</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer-component></footer-component>
+
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+
+</html>
